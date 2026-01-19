@@ -1,0 +1,22 @@
+.InfoBox {
+    display: flex;
+    justify-content: center; /* Centers the .info-card horizontally */
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.info-card {
+    display: flex;
+    flex-direction: column; /* Stack content inside the card */
+    align-items: center;   /* Center content horizontally inside the card */
+    
+    min-width: 300px; /* Match SearchBox for consistency */
+    max-width: 90px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center; /* Ensure text inside is centered */
+}
+

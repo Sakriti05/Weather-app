@@ -1,0 +1,8 @@
+.SearchBox {
+  text-align: center;
+  justify-content: center;          /* Use flexbox */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center h3 and form horizontally within SearchBox */
+}
+

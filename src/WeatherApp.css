@@ -1,0 +1,25 @@
+.WeatherApp {
+  display: flex; /* Make WeatherApp a flex container */
+  flex-direction: column; /* Stack its children (h2, SearchBox, InfoBox) vertically */
+  align-items: center;   /* Center its children horizontally within WeatherApp */
+  width: 100%; /* Allow WeatherApp to take available width */
+  height: 700px;
+  max-width: 500px; /* Optional: Constrain the max width of your app for better layout on large screens */
+  
+  /* Background and padding for the overall app container for visual appeal */
+  background-color: #f0f0f0; /* Light background for the whole app block */
+  border-radius: 15px; /* Slightly rounded corners for the app block */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Soft shadow for the app block */
+  padding: 30px; /* Padding inside the WeatherApp container */
+  background-image: url(https://plus.unsplash.com/premium_photo-1669809948017-518b5d800d73?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8d2VhdGhlcnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=1000);
+}
+
+
+
+
+
+
+
+
+
+
